@@ -1,0 +1,88 @@
+*{
+    box-sizing: border-box;
+    margin: 0px;
+    padding: 0px;
+}
+.g1{
+    width: 1600px;
+    height: 270px;
+    background-color: darkblue;
+    position: relative;
+}
+.a1{
+    position: absolute;
+
+}
+.a1 img{
+    width: 1600px;
+    height: 200px;
+}
+.a2{
+    position: absolute;
+    top: 210px;
+    left: 250px;
+    display: flex;
+    text-align: center;
+    gap: 50px;
+    font-size: 20px;
+    color: white;
+}
+.a2 a{
+    color: white;
+    text-decoration: none;
+}
+.a2 a:hover{
+    transform: scale(1.1);
+    transition: 0.3s ease-in-out;
+    background-color: green;
+    width: 150px;
+    height: 50px;
+    text-align: center;
+    border-radius: 2px;
+}
+.g2{
+    width: 1600px;
+    height: 150px;
+    background-color:white;
+    position: relative;
+}
+.g2 p{
+    position: absolute;
+    top: 20px;
+}
+.g2 h1{
+    position: absolute;
+    top: 90px;
+    left: 600px;
+}
+.g3{
+    width: 1600px;
+    height: 300px;
+    background-color:white;
+    position: relative;
+}
+.a3{
+ position: absolute;
+ top: 20px;
+ left: 20px;
+display: flex;
+gap: 20px;
+}
+.a3 img{
+    width: 350px;
+    height: 220px;
+    border: yellow solid 5px;
+}
+.a4{
+    width: 1600px;
+    height: 50px;
+    background-color: rgb(21, 0, 255);
+    position: absolute;
+    bottom: 0px;
+}
+.a4 p{
+    position: absolute;
+    top: 10px;
+    left: 600px;
+}
+
